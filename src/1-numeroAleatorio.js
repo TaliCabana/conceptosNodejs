@@ -3,8 +3,9 @@
 const argumentos = process.argv;
 const args = argumentos.slice(2);
 
-//console.log(argumentos)
+// console.log(argumentos)
 console.log(args);
+
 // declarar variables de min y max
 let min = 1;
 let max = 100;
@@ -19,11 +20,10 @@ if (args.length === 2) {
     max = maxParse;
   } else {
     console.log(
-      `⚠ Rango inválido. Usaremos los valores por defecto min=1 y max=100`
+      "⚠ Rango inválido. Usaremos los valores por defecto min=1 y max=100 "
     );
   }
 }
-
 // realizar el aleatorio
 const aleatorio = Math.floor(Math.random() * (max - min + 1)) + min;
 console.log(`El número aleatorio entre ${min} y ${max} es ${aleatorio}`);
